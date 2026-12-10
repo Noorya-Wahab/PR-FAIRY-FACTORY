@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 56" width="880" height="56">
+<defs>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.55" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="m"><rect width="880" height="56" fill="url(#fade)"/></mask>
+</defs>
+<g mask="url(#m)">
+<path d="M3,56 V44 Q3,22 25,22 H855 Q877,22 877,44 V56" fill="#AF924C" fill-opacity="0.07" stroke="#AF924C" stroke-width="3"/>
+</g>
+<path d="M457.6,33 Q459.56,38.04 464.6,40 Q459.56,41.96 457.6,47 Q455.64000000000004,41.96 450.6,40 Q455.64000000000004,38.04 457.6,33Z" fill="#AF924C" opacity="0.8"/>
+<path d="M528.0,52 Q529.12,54.88 532.0,56 Q529.12,57.12 528.0,60 Q526.88,57.12 524.0,56 Q526.88,54.88 528.0,52Z" fill="#AF924C" opacity="0.6"/>
+<path d="M616.0,31 Q617.4,34.6 621.0,36 Q617.4,37.4 616.0,41 Q614.6,37.4 611.0,36 Q614.6,34.6 616.0,31Z" fill="#AF924C" opacity="0.7"/>
+<path d="M760,46 Q761.68,50.32 766,52 Q761.68,53.68 760,58 Q758.32,53.68 754,52 Q758.32,50.32 760,46Z" fill="#AF924C" opacity="0.8"/>
+<image href="data:image/gif;base64,R0lGODlhFAAUAKIHANP2+qbm7cfnU//5qP/lT////6uBgf///yH/C05FVFNDQVBFMi4wAwEAAAAh+QQJUAAHACwAAAAAFAAUAAADY3h6tv7NGRCfVCZPXVcWGQOMQdBBUmlal2cWHcdyUTbcQ+ihmIHnrKAPd8JYhrci4/gjNGJMnNMAwgA9NwJh4FxacxqttqA9GcQEMlpcPKcLanXXixHL0UrGGs/rrXVBHjIOCQAh+QQFUAAHACwAAAAAFAAUAAADW3hq2v7OAAbrMXhieyMAAVUZgniF3PJg5sW2neoSNL1xxqDrNQEvO16h98sFezaIMTigDZMi46uJbOVMBqRvNbASnj6rskBOrpRfc2pBjFhyNWwpguHd3KO7IgEAOw==" x="794" y="2" width="48" height="48" style="image-rendering:pixelated"/>
+</svg>
